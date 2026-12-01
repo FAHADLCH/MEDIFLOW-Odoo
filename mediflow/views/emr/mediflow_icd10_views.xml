@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_mediflow_icd10_list" model="ir.ui.view">
+        <field name="name">mediflow.icd10.list</field>
+        <field name="model">mediflow.icd10</field>
+        <field name="arch" type="xml">
+            <list string="ICD-10 Codes" editable="bottom">
+                <field name="code"/>
+                <field name="name"/>
+                <field name="specialty_id"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_mediflow_icd10_search" model="ir.ui.view">
+        <field name="name">mediflow.icd10.search</field>
+        <field name="model">mediflow.icd10</field>
+        <field name="arch" type="xml">
+            <search string="ICD-10 Codes">
+                <field name="code"/>
+                <field name="name"/>
+                <field name="specialty_id"/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+                <group>
+                    <filter name="group_specialty" string="Specialty" context="{'group_by': 'specialty_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_mediflow_icd10" model="ir.actions.act_window">
+        <field name="name">ICD-10 Codes</field>
+        <field name="res_model">mediflow.icd10</field>
+        <field name="view_mode">list</field>
+    </record>
+
+</odoo>

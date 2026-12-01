@@ -44,3 +44,5 @@ access_document_nurse,document.nurse,model_mediflow_clinical_document,mediflow.g
 access_document_doctor,document.doctor,model_mediflow_clinical_document,mediflow.group_mediflow_doctor,1,1,1,1
 access_document_compliance,document.compliance,model_mediflow_clinical_document,mediflow.group_mediflow_compliance,1,0,0,0
 access_document_admin,document.admin,model_mediflow_clinical_document,mediflow.group_mediflow_admin,1,1,1,1
+access_icd10_user,icd10.user,model_mediflow_icd10,base.group_user,1,0,0,0
+access_icd10_admin,icd10.admin,model_mediflow_icd10,mediflow.group_mediflow_admin,1,1,1,1

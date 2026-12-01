@@ -3,7 +3,8 @@
 
     <!-- Root MEDIFLOW menu shared by all modules -->
     <menuitem id="menu_mediflow_root"
-              name="MEDIFLOW"
+              name="MedCentrix"
+              web_icon="mediflow,static/description/icon.png"
               sequence="10"/>
 
     <!-- Compliance / administration section -->

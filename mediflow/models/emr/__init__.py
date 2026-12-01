@@ -9,3 +9,4 @@ from . import mediflow_vital_sign
 from . import mediflow_immunization
 from . import mediflow_consent
 from . import mediflow_clinical_document
+from . import mediflow_icd10

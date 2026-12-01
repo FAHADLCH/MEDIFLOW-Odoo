@@ -113,6 +113,7 @@
         <img src="sa_logo_live_20260617.png" alt="SA Systems" style="display:block;width:clamp(160px,45vw,340px);height:auto;"/>
       </div>
       <h2 style="margin:18px 0 8px;color:#FFFFFF;font-weight:800;font-size:clamp(19px,4vw,22px);">About SA Systems</h2>
+      
       <p style="margin:0 auto;max-width:720px;font-size:clamp(14px,3.2vw,16px);line-height:1.6;color:#CFCFCF;overflow-wrap:break-word;">SA Systems builds business software that grows smarter. Offices in Lahore, the UK and the US. ISO&nbsp;27001-aligned and GDPR-ready.</p>
       <p style="margin:18px 0 0;font-size:15px;overflow-wrap:break-word;"><a href="https://sasystems.solutions/custom-web-app-development" style="color:#E5232A;text-decoration:none;font-weight:700;">sasystems.solutions</a>&nbsp;&middot;&nbsp;<a href="mailto:info@sasystems.solutions" style="color:#E5232A;text-decoration:none;font-weight:700;">info@sasystems.solutions</a></p>
     </div>
@@ -153,6 +154,9 @@
         'data/emr/mediflow_emr_data.xml',
         'views/emr/mediflow_patient_views.xml',
         'views/emr/mediflow_practitioner_views.xml',
+
+        'views/emr/mediflow_icd10_views.xml',
+
         'views/emr/mediflow_encounter_views.xml',
         'views/emr/mediflow_clinical_views.xml',
         'views/emr/mediflow_emr_menus.xml',

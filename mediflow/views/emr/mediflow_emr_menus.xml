@@ -45,5 +45,11 @@
               parent="mediflow.menu_mediflow_config"
               action="action_mediflow_specialty"
               sequence="20"/>
+    
+    <menuitem id="menu_mediflow_icd10"
+              name="ICD-10 Codes"
+              parent="mediflow.menu_mediflow_config"
+              action="action_mediflow_icd10"
+              sequence="30"/>
 
 </odoo>

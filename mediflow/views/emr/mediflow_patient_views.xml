@@ -77,7 +77,7 @@
                             <field name="problem_ids">
                                 <list>
                                     <field name="name"/>
-                                    <field name="icd_code"/>
+                                    <field name="icd10_id"/>
                                     <field name="clinical_status"/>
                                     <field name="onset_date"/>
                                 </list>

@@ -312,6 +312,7 @@ msgstr "Activar"
 #: model:ir.model.fields.selection,name:mediflow.selection__mediflow_problem__clinical_status__active
 #: model_terms:ir.ui.view,arch_db:mediflow.view_mediflow_coverage_search
 #: model_terms:ir.ui.view,arch_db:mediflow.view_mediflow_patient_search
+#: model:ir.model.fields,field_description:mediflow.field_mediflow_icd10__active
 msgid "Active"
 msgstr "Activo"
 
@@ -1177,6 +1178,8 @@ msgstr "% de copago"
 #: model:ir.model.fields,field_description:mediflow.field_mediflow_region_profile__code
 #: model:ir.model.fields,field_description:mediflow.field_mediflow_specialty__code
 #: model_terms:ir.ui.view,arch_db:mediflow.view_mediflow_region_profile_form
+#: model:ir.model.fields,field_description:mediflow.field_mediflow_icd10__code
+#: model_terms:ir.ui.view,arch_db:mediflow.view_mediflow_icd10_search
 msgid "Code"
 msgstr "Código"
 
@@ -1692,6 +1695,7 @@ msgstr "Denegar"
 
 #. module: mediflow
 #: model:ir.model.fields,field_description:mediflow.field_mediflow_charge_item__name
+#: model:ir.model.fields,field_description:mediflow.field_mediflow_icd10__name
 msgid "Description"
 msgstr "Descripción"
 
@@ -2418,6 +2422,7 @@ msgstr "Alto riesgo de inasistencia"
 
 #. module: mediflow
 #: model:ir.model.fields,field_description:mediflow.field_mediflow_problem__icd_code
+#: model:ir.model,name:mediflow.model_mediflow_icd10
 msgid "ICD-10 Code"
 msgstr "Código CIE-10"
 
@@ -3167,8 +3172,8 @@ msgstr "Bajo"
 #. module: mediflow
 #: model:ir.module.category,name:mediflow.module_category_mediflow
 #: model:ir.ui.menu,name:mediflow.menu_mediflow_root
-msgid "MEDIFLOW"
-msgstr "MEDIFLOW"
+msgid "MedCentrix"
+msgstr "MedCentrix"
 
 #. module: mediflow
 #: model:ir.model,name:mediflow.model_mediflow_ai_assistant
@@ -5270,6 +5275,8 @@ msgstr "Especialidades"
 
 #. module: mediflow
 #: model:ir.model.fields,field_description:mediflow.field_mediflow_practitioner__specialty_id
+#: model:ir.model.fields,field_description:mediflow.field_mediflow_icd10__specialty_id
+#: model_terms:ir.ui.view,arch_db:mediflow.view_mediflow_icd10_search
 msgid "Specialty"
 msgstr "Especialidad"
 
@@ -6143,3 +6150,21 @@ msgstr "pendiente"
 #: code:addons/mediflow/models/ai/mediflow_ai_provider.py:0
 msgid "unknown error"
 msgstr "error desconocido"
+
+#. module: mediflow
+#: model:ir.model.fields,field_description:mediflow.field_mediflow_problem__icd10_id
+msgid "ICD-10"
+msgstr "CIE-10"
+
+#. module: mediflow
+#: model:ir.actions.act_window,name:mediflow.action_mediflow_icd10
+#: model:ir.ui.menu,name:mediflow.menu_mediflow_icd10
+#: model_terms:ir.ui.view,arch_db:mediflow.view_mediflow_icd10_list
+#: model_terms:ir.ui.view,arch_db:mediflow.view_mediflow_icd10_search
+msgid "ICD-10 Codes"
+msgstr "Códigos CIE-10"
+
+#. module: mediflow
+#: model_terms:ir.ui.view,arch_db:mediflow.view_mediflow_icd10_search
+msgid "Archived"
+msgstr "Archivado"

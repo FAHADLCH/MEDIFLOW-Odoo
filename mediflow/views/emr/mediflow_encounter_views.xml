@@ -77,8 +77,8 @@
                             <field name="problem_ids" context="{'default_patient_id': patient_id}">
                                 <list editable="bottom">
                                     <field name="patient_id" column_invisible="1"/>
+                                    <field name="icd10_id" options="{'no_create': True}"/>
                                     <field name="name"/>
-                                    <field name="icd_code"/>
                                     <field name="clinical_status"/>
                                     <field name="severity"/>
                                 </list>
